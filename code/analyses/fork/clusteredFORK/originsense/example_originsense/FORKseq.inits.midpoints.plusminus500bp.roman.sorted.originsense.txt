@@ -1,0 +1,40 @@
+Prevalence	P(A)	0.0152018063936	Exp_PPV_and_Exp_FOR
+PositiveRate	P(B)	0.121773092854	Exp_SN_and_Exp_FPR
+Product	P(A)P(B)	0.00185117098152	Exp_joint
+Conditional_P(A|B)	P(B|A)P(A)/P(B)	0.0765004589055
+Conditional_P(B|A)	P(A|B)P(B)/P(A)	0.612802008158
+Joint_P(A,B)	P(B|A)P(A)	0.00931569748565
+Joint_P(A,B)	P(A|B)P(B)	0.00931569748565
+Union	P(A)+P(B)-P(A,B)	0.127659201762
+Exp_Union	P(A)+P(B)-P(A)p(B)	0.135123728266
+ExpJaccard	P(A)P(B)/(P(A)+P(B)-P(A)P(B))	0.0136998216766
+ObsJaccard	P(A,B)/P(AUB)	0.0729731766852
+Exp_FDR	P(Ac)	0.984798193606	Exp_NPV
+Exp_SP	P(Bc)	0.878226907146	Exp_FNR
+Exp_F_score	2*(Exp_SN*Exp_PPV)/(Exp_SN+Exp_PPV)	0.0270293461311
+Exp_Accuracy	p(A)*p(B)+p(Ac)*p(Bc)	0.866727442716
+SN	P(B|A)	0.612802008158
+FNR	P(Bc|A)	0.387197991842
+PPV	P(A|B)	0.0765004589055
+FDR	P(Ac|B)	0.923499541094
+SP	P(Bc|Ac)	0.885806659579
+FPR	P(B|Ac)	0.114193340421
+NPV	P(Ac|Bc)	0.993297735631
+FOR	P(A|Bc)	0.00670226436936
+F_score	2*(SN*PPV)/(SN+PPV)	0.136020505024
+Accuracy	P(A,B)+P(Ac,Bc)	0.881656495724
+Benchmark_Accuracy	NoPositiveTests	0.984798193606
+SN_Exp_Num_Knowns_Ovlp_Peaks	E(B|A)	0.154467196156
+SN_Obs_Num_Knowns_Ovlp_Peaks	O(B|A)	0.785185185185
+SN_Pvalue_Num_Knowns_Ovlp_Peaks	P(O>=O(B|A)|E(B|A))	8.41336015530851e-175
+PPV_Exp_Num_Peaks_Ovlp_Knowns	E(A|B)	0.0720474646366
+PPV_Obs_Num_Peaks_Ovlp_Knowns	O(A|B)	0.363218390805
+PPV_Pvalue_Num_Peaks_Ovlp_Knowns	P(O>=O(A|B)|E(A|B))	1.2741323681084424e-133
+Exp_F_score_overlap_method	2*(SN_exp*PPV_exp)/(SN_exp+PPV_exp)	0.0982626891665
+Obs_F_score_overlap_method	2*(SN_obs*PPV_obs)/(SN_obs+PPV_obs)	0.496678529063
+BEDtoolsKnownJaccard	Intersect/Union	0.0729732
+BEDtoolsPeakJaccard	Intersect/Union	0.0729732
+ProbJaccard	P(A,b)/P(AUB)	0.0729731766852
+Fisher_AB	ExactTestPvalue	1.5854e-197
+Fisher_BA	ExactTestPvalue	1.5854e-197
+ROC	x,y	0.114193340421,0.612802008158

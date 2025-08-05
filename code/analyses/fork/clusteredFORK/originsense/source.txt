@@ -1,0 +1,6 @@
+MED=../weightedCenters/FORK.initiation-zone.weighted-center.median.bed 
+MEAN=../weightedCenters/FORK.initiation-zone.weighted-center.mean.bed
+MID=../FORK.inits.midpoints.clustered-initiationzones.midpoints.bed
+WHOLE=../FORK.inits.midpoints.clustered-initiationzones.bed
+
+KNOWNS=../../../known_origins/ARS_oridb_sacCer3_confirmed.sorted.bed
