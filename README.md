@@ -19,3 +19,25 @@ Miiko Sokka*, John M. Urban*, Nicola Neretti, and Susan A. Gerbi.
 
 
 
+# Datasets generated in this study
+- can be found at the European Nucleotide Archive (ENA) at EMBL-EBI project accession ID: PRJEB95028.
+
+|method|Accession|
+|---|---|
+|tSNS rep1| TBD |
+|tSNS rep2| TBD |
+|iSNS rep1| TBD |
+|iSNS rep2| TBD |
+
+
+# Published datasets used
+|method|SRA|
+|---|---|
+|OK-seq|SRR364781|
+|OK-seq|SRR364782|
+|ORC|SRR1261246|
+|ORC|SRR1261247|
+
+
+# Funding
+- National Institutes of Health [GM121455 to SAG].

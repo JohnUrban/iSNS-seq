@@ -1,3 +1,6 @@
+## one needs to perform the steps as described in above directory to produce OEM bedGraphs.
+## Then this can be run.
+
 for BDG in ../files/01-OEM-signal/*-swOEM.bedGraph.gz ; do 
   BASE=$( basename $BDG .bedGraph.gz ) ;
   echo $BASE ;

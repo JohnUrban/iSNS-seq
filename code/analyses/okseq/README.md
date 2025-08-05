@@ -1,3 +1,10 @@
+# Published datasets used
+|method|SRA|
+|---|---|
+|OK-seq|SRR364781|
+|OK-seq|SRR364782|
+
+
 # Summary
 OK-seq peaks were called by computing the origin efficiency metric (OEM) and finding positive value OEM peaks.
 - we evaluated a few different ways of processing the ok-seq datasets (see codebase for all code)
