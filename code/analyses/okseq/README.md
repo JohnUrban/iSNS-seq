@@ -32,6 +32,7 @@ OK-seq peaks were called by computing the origin efficiency metric (OEM) and fin
 5. strand-specific depth file:
 	- plus and minus strand frag cov BDGs were expanded and combined into a single bp, 1-based read depth file with columns: chr, pos, strand, cov.
 
+
         ```
 	varStepBdgToSingleStepBdg.py $PBDG | awk 'OFS="\t" {print $1,$3,"+",int($4)}' > ${OUTDIR}/${PRE}.tmp
 	varStepBdgToSingleStepBdg.py $NBDG | awk 'OFS="\t" {print $1,$3,"-",int($4)}' >> ${OUTDIR}/${PRE}.tmp
