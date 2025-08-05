@@ -41,9 +41,13 @@ OK-seq peaks were called by computing the origin efficiency metric (OEM) and fin
         ```
 
 6. strandSwitchMetrics.py is then used to compute a variety of strand switch metrics in TSV file, which is then used to create the OEM BDG (or other BDGs).
+
         ```
+
 	strandSwitchMetrics.py -i ${TSV} -f 2 -F 2 -w 10000 --pseudocount 1 > ${OUTDIR}/${PRE}.tsv
+
 	awk 'OFS="\t" {print $1, $2-1, $2,$3}' ${OUTDIR}/${PRE}.tsv > ${OUTDIR}/${PRE}-swOEM.bedGraph
+
 	```
 
 7. OEM filtering
