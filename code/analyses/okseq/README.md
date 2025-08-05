@@ -31,17 +31,19 @@ OK-seq peaks were called by computing the origin efficiency metric (OEM) and fin
 
 5. strand-specific depth file:
 	- plus and minus strand frag cov BDGs were expanded and combined into a single bp, 1-based read depth file with columns: chr, pos, strand, cov.
-
-
         
 	```varStepBdgToSingleStepBdg.py $PBDG | awk 'OFS="\t" {print $1,$3,"+",int($4)}' > ${OUTDIR}/${PRE}.tmp```
+
 	```varStepBdgToSingleStepBdg.py $NBDG | awk 'OFS="\t" {print $1,$3,"-",int($4)}' >> ${OUTDIR}/${PRE}.tmp```
+
 	```sort -k1,1 -k2,2n -k3,3 ${OUTDIR}/${PRE}.tmp > ${OUTDIR}/${PRE}.tsv```
+
 	```rm ${OUTDIR}/${PRE}.tmp```
 
 6. strandSwitchMetrics.py is then used to compute a variety of strand switch metrics in TSV file, which is then used to create the OEM BDG (or other BDGs).
 
         ```strandSwitchMetrics.py -i ${TSV} -f 2 -F 2 -w 10000 --pseudocount 1 > ${OUTDIR}/${PRE}.tsv```
+
 	```awk 'OFS="\t" {print $1, $2-1, $2,$3}' ${OUTDIR}/${PRE}.tsv > ${OUTDIR}/${PRE}-swOEM.bedGraph```
 
 7. OEM filtering
