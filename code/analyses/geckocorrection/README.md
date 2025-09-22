@@ -1,4 +1,4 @@
-This is one of the pipelines we used to visualize GC-corrected read depth.
+This the pipelines we used to compute GC-corrected read depth, which was one of the ways we viewed read depth in IGV.
 - One way to normalize read depth in bins is to use the median across all bins.
 - To account for GC content, instead for a given bin with a given GC content, we use the median across all bins with the same GC content.
 - For this paper, we used "MAD units", which are analogous to robust Z-scores that used the median and MAD instead of the mean and standard deviation, respectively.

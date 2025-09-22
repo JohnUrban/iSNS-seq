@@ -1,10 +1,21 @@
 #!/bin/bash
 
-GECKO=$( which geckocorrection.py )
-FRAG_COV_BDG_DIR=binCov_w100s100_BDG
-YEASTGENOMEFA=
+
+## ASSUMES YOU HAVE A DIRECTORY FULL OF BEDGRAPHS WITH FRAG COV IN BINS
+
+##########################
+### INPUTS
+##########################
+GECKO=$( which geckocorrection.py )	## 
+FRAG_COV_BDG_DIR=			## Example: binCov_w100s100_BDG
+YEASTGENOMEFA=				##
 
 
+
+
+##########################
+### FXN
+##########################
 function makeGcTab {
   GC=${1}
   SIG=${2}
@@ -12,6 +23,9 @@ function makeGcTab {
 }
 
 
+##########################
+### RUN
+##########################
 # get -gc
 nucBed -fi ${YEASTGENOMEFA} -bed w100s100.bed | awk '!/^#/ {OFS="\t" ; print $1,$2,$3,$6}' > w100s100.gc.bed 
 sortBed -g ${YEASTGENOMEFA}.genome -i w100s100.gc.bed > w100s100.gc.sorted.bed 
