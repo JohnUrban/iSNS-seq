@@ -1,3 +1,4 @@
 KNOWNS=../../../data_yeast-NS-seq/origin-locations/ARS_oridb_sacCer3_confirmed.sorted.bed
-G=../../../data_yeast-NS-seq/yeast-genome/sacCer3-spike.genome
+#G=../../../data_yeast-NS-seq/yeast-genome/sacCer3-spike.genome
+G=~/Google-Drives/dr.john.urban/Carnegie/Projects/Miiko-NS-seq/data_yeast-NS-seq/yeast-genome/sacCer3-spike.genome
 WHOLE=../../recomendedFiles/clusteredFORK/FORK.inits.midpoints.clustered-initiationzones.bed
