@@ -20,7 +20,7 @@ Miiko Sokka*, John M. Urban*, Nicola Neretti, and Susan A. Gerbi.
 
 
 # Datasets generated in this study
-- can be found at the European Nucleotide Archive (ENA) at EMBL-EBI project accession ID: PRJEB95028.
+- can be found at the European Nucleotide Archive (ENA) at EMBL-EBI project accession ID: PRJEB95115. (Edit: formerly PRJEB95028).
 
 |method|Accession|
 |---|---|
